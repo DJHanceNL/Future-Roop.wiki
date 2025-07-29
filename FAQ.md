@@ -9,7 +9,7 @@ and get inside the venv:
 `env\Scripts\activate`
 
 
-`pip uninstall torch torchvision onnxruntime-gpu`
+`pip uninstall torch torchvision onnxruntime-gpu onnxruntime`
 `pip install onnxruntime-directml`
 `pip install torch-directml`
 
